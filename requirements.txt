@@ -1,0 +1,4 @@
+pyscard
+ecdsa
+fpylll
+cysignals
